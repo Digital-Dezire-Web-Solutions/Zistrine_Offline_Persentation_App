@@ -11,7 +11,7 @@ function App() {
     <FileProvider>
       <Router>
         <Routes>
-          <Route path="/home" exact element={<Home />} />
+          <Route path="/home" exact element={<Home />} /> 
           <Route path="/storage" exact element={<Storage />} />
           <Route path="/" exact element={<Upload />} />
         </Routes>
